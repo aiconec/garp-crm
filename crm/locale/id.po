@@ -5080,7 +5080,7 @@ msgstr "Kata sandi baru tidak boleh sama dengan kata sandi saat ini. Silakan pil
 
 #: frontend/src/components/Modals/CreateDocumentModal.vue:84
 msgid "New {0}"
-msgstr "Baru {0}"
+msgstr "{0} Baru"
 
 #. Option for the 'Timeline Sort Order' (Select) field in DocType 'FCRM
 #. Settings'
