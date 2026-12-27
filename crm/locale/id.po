@@ -8926,3 +8926,8 @@ msgstr "⚠️ Data tidak ditemukan untuk bidang induk: {0}"
 msgid "⚠️ No row found for idx: {0} in parent field: {1}"
 msgstr "Baris tidak ditemukan untuk idx: {0} di dalam bidang induk: {1}"
 
+msgid "Call Logs"
+msgstr "Log Panggilan"
+
+msgid "Service Level Agreements"
+msgstr "Perjanjian Tingkat Layanan"
